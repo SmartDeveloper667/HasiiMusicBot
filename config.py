@@ -68,10 +68,22 @@ class Config:
         self.POT_PROVIDER_URL: str = getenv("POT_PROVIDER_URL", "").strip()
 
         
-# SMART MUSIC API
-self.NEXGEN_API_KEY = ""
-self.NEXGEN_API_URL = "https://web-production-aa43dd3a.up.railway.app"
-self.NEXGEN_VIDEO_API_URL = "https://web-production-aa43dd3a.up.railway.app"
+
+        # SMART MUSIC API CONFIGURATION
+        self.NEXGEN_API_KEY: str = getenv(
+            "NEXGEN_API_KEY", ""
+        ).strip()
+
+        self.NEXGEN_API_URL: str = getenv(
+            "NEXGEN_API_URL",
+            "https://web-production-aa43dd3a.up.railway.app"
+        ).strip().rstrip("/")
+
+        self.NEXGEN_VIDEO_API_URL: str = getenv(
+            "NEXGEN_VIDEO_API_URL",
+            "https://web-production-aa43dd3a.up.railway.app"
+        ).strip().rstrip("/")
+
 
 
         # IMAGE URLS
