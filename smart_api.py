@@ -1,6 +1,6 @@
 import aiohttp
 
-API_URL = "https://smart-music-api-production.up.railway.app"
+API_URL = "https://web-production-aa43dd3a.up.railway.app"
 
 async def check_api():
     async with aiohttp.ClientSession() as session:
