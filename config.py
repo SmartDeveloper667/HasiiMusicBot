@@ -67,12 +67,12 @@ class Config:
         # bgutil PO token provider server, e.g. http://bgutil-provider:4416
         self.POT_PROVIDER_URL: str = getenv("POT_PROVIDER_URL", "").strip()
 
-        # OPTIONAL DOWNLOAD API (tried before yt-dlp + cookies)
-        # Free key: https://console.nexgenbots.xyz
-        self.NEXGEN_API_KEY: str = getenv("NEXGEN_API_KEY", "").strip()
-        self.NEXGEN_API_URL: str = getenv("NEXGEN_API_URL", "https://web-production-99be110d.up.railway.app").strip()
-        self.NEXGEN_VIDEO_API_URL: str = getenv(
-            "NEXGEN_VIDEO_API_URL ", "https://web-production-99be110d.up.railway.app").strip()
+        
+# SMART MUSIC API
+self.NEXGEN_API_KEY = ""
+self.NEXGEN_API_URL = "https://web-production-aa43dd3a.up.railway.app"
+self.NEXGEN_VIDEO_API_URL = "https://web-production-aa43dd3a.up.railway.app"
+
 
         # IMAGE URLS
         self.DEFAULT_THUMB: str = getenv(
