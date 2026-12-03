@@ -76,12 +76,12 @@ class Config:
 
         self.NEXGEN_API_URL: str = getenv(
             "NEXGEN_API_URL",
-            "https://web-production-aa43dd3a.up.railway.app"
+            "https://api.artistbotsapi.bond"
         ).strip().rstrip("/")
 
         self.NEXGEN_VIDEO_API_URL: str = getenv(
             "NEXGEN_VIDEO_API_URL",
-            "https://web-production-aa43dd3a.up.railway.app"
+            "https://api.artistbotsapi.bond"
         ).strip().rstrip("/")
 
 
